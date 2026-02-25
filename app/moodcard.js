@@ -3,13 +3,13 @@ export default function MoodCard({ date, mood, description }) {
   const getBackgroundColor = () => {
     switch (mood) {
       case "😄":
-        return "#fef9c3"; // yellow
+        return "#1e1e1a"; 
       case "😴":
-        return "#e5e7eb"; // gray
+        return "#0a0b0d"; 
       case "😎":
-        return "#bfdbfe"; // blue
+        return "#0f1011"; 
       default:
-        return "#ffffff";
+        return "#181717";
     }
   };
 
@@ -28,7 +28,7 @@ const styles = {
     borderRadius: "10px",
     margin: "10px",
     width: "250px",
-    boxShadow: "0 4px 6px rgba(0,0,0,0.1)",
+    boxShadow: "0 4px 6px rgba(247, 251, 247, 0)",
     textAlign: "center"
   },
   emoji: {

@@ -1,7 +1,7 @@
 export default function Footer() {
   return (
     <footer style={styles.footer}>
-      <p>© 2026 Emoji Mood Tracker. All rights reserved.</p>
+      <p></p>
     </footer>
   );
 }
@@ -10,7 +10,7 @@ const styles = {
   footer: {
     textAlign: "center",
     padding: "15px",
-    backgroundColor: "#f3f4f6",
+    backgroundColor: "#08090b",
     marginTop: "30px"
   }
 };
